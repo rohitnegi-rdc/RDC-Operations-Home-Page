@@ -1,0 +1,7 @@
+services:
+  rdc-ops-home:
+    build: .
+    container_name: rdc-ops-home
+    ports:
+      - "6009:6009"
+    restart: unless-stopped
