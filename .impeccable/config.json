@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-08-27T11:07:54.438Z",
+        "reason": "user confirmed: Inter is one deliberate leg of DESIGN.md's documented three-font system (Plus Jakarta Sans display / Inter body / JetBrains Mono data), chosen during /impeccable document's typography interview"
+      }
+    ]
+  }
+}

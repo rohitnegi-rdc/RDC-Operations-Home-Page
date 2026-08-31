@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-27T00:00:00.000Z",
+  "title": "Design System: OPS.RDCC.AI",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "oklch(0.19 0.002 90)",
+        "tonalRamp": [
+          "oklch(0.15 0.002 90)",
+          "oklch(0.25 0.002 90)",
+          "oklch(0.35 0.002 90)",
+          "oklch(0.45 0.002 90)",
+          "oklch(0.55 0.002 90)",
+          "oklch(0.68 0.002 90)",
+          "oklch(0.82 0.002 90)",
+          "oklch(0.95 0.002 90)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(0.98 0.004 100)",
+        "tonalRamp": [
+          "oklch(0.9 0.004 100)",
+          "oklch(0.92 0.004 100)",
+          "oklch(0.94 0.004 100)",
+          "oklch(0.95 0.004 100)",
+          "oklch(0.96 0.004 100)",
+          "oklch(0.97 0.004 100)",
+          "oklch(0.98 0.004 100)",
+          "oklch(0.99 0.004 100)"
+        ]
+      },
+      "field-green": {
+        "role": "secondary",
+        "displayName": "Field Green",
+        "canonical": "oklch(0.5 0.14 149)",
+        "tonalRamp": [
+          "oklch(0.15 0.06 149)",
+          "oklch(0.25 0.09 149)",
+          "oklch(0.35 0.11 149)",
+          "oklch(0.42 0.13 149)",
+          "oklch(0.5 0.14 149)",
+          "oklch(0.62 0.13 149)",
+          "oklch(0.78 0.1 149)",
+          "oklch(0.92 0.05 149)"
+        ]
+      },
+      "ledger-band": {
+        "role": "neutral",
+        "displayName": "Ledger Band",
+        "canonical": "oklch(0.19 0.005 95)",
+        "tonalRamp": [
+          "oklch(0.08 0.005 95)",
+          "oklch(0.12 0.005 95)",
+          "oklch(0.16 0.005 95)",
+          "oklch(0.19 0.005 95)",
+          "oklch(0.24 0.005 95)",
+          "oklch(0.32 0.005 95)",
+          "oklch(0.45 0.005 95)",
+          "oklch(0.6 0.005 95)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Section H1/H2 headlines only, Plus Jakarta Sans 800." },
+      "body": { "displayName": "Body", "purpose": "All paragraph copy, Inter 400." },
+      "label": { "displayName": "Label", "purpose": "Uppercase tracked eyebrows, nav links, stat/metric labels." },
+      "mono": { "displayName": "Measured Data", "purpose": "Any number that is a real current measurement: stats, step badges, percentages." }
+    },
+    "motion": [
+      { "name": "card-lift", "value": "transform 0.32s cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "CTA card hover lift (translateY -4px) and border-color shift to Field Green." },
+      { "name": "trace-draw", "value": "0.6s cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Line-art icon stroke draw-in, on scroll reveal and on hover retrace." },
+      { "name": "reveal", "value": "0.62s cubic-bezier ease power3.out, stagger 0.07s", "purpose": "Section content fade + 30px slide-up on scroll-into-view, once per element." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink-on-paper inverted fill, the default action button (e.g. 'Send message').",
+      "html": "<button class=\"ds-btn-primary\">Send message</button>",
+      "css": ".ds-btn-primary { background: oklch(0.19 0.002 90); color: oklch(0.98 0.004 100); font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; font-weight: 500; padding: 0.5rem 1rem; height: 2rem; border-radius: 0.625rem; border: 1px solid transparent; cursor: pointer; transition: background 0.2s; } .ds-btn-primary:hover { background: color-mix(in oklch, oklch(0.19 0.002 90) 80%, transparent); } .ds-btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 3px oklch(0.19 0.002 90 / 30%); border-color: oklch(0.19 0.002 90 / 50%); }"
+    },
+    {
+      "name": "Outline Button (Pill CTA)",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Paper background, hairline border — used for the 'Get in touch' CTA pill.",
+      "html": "<button class=\"ds-btn-outline\">Get in touch <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/><polyline points=\"12 5 19 12 12 19\"/></svg></button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; gap: 0.375rem; background: oklch(0.98 0.004 100); color: oklch(0.19 0.002 90); font-family: Inter, system-ui, sans-serif; font-size: 0.9375rem; font-weight: 500; padding: 0.625rem 1.25rem; border-radius: 0.625rem; border: 1px solid oklch(0.19 0.002 90 / 10%); cursor: pointer; transition: background 0.2s, border-color 0.2s; } .ds-btn-outline:hover { background: oklch(0.95 0.004 100); border-color: oklch(0.19 0.002 90 / 30%); } .ds-btn-outline:focus-visible { outline: none; box-shadow: 0 0 0 3px oklch(0.19 0.002 90 / 30%); }"
+    },
+    {
+      "name": "Live Badge",
+      "kind": "chip",
+      "refersTo": "badge-live",
+      "description": "Status pill used exclusively for a genuinely live application.",
+      "html": "<span class=\"ds-badge-live\"><span class=\"ds-badge-live-dot\"></span>Live</span>",
+      "css": ".ds-badge-live { display: inline-flex; align-items: center; gap: 0.375rem; background: transparent; color: oklch(0.5 0.14 149); font-family: Inter, system-ui, sans-serif; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; padding: 0.25rem 0.75rem; border-radius: 999px; border: 1px solid oklch(0.5 0.14 149 / 30%); } .ds-badge-live-dot { width: 0.375rem; height: 0.375rem; border-radius: 999px; background: oklch(0.5 0.14 149); }"
+    },
+    {
+      "name": "Application Card",
+      "kind": "card",
+      "refersTo": "card-primary",
+      "description": "The signature card style: white surface on cream page, hairline border, no shadow.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-header\"><span class=\"ds-card-icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg></span><span class=\"ds-badge-live\"><span class=\"ds-badge-live-dot\"></span>Live</span></div><h3 class=\"ds-card-title\">RDC TARA OPS</h3><p class=\"ds-card-body\">AI-powered operational support assistant.</p></div>",
+      "css": ".ds-card { background: oklch(1 0 0); border: 1px solid oklch(0.19 0.002 90 / 10%); border-radius: 1.125rem; padding: 2rem; max-width: 32rem; } .ds-card-header { display: flex; align-items: center; justify-content: space-between; } .ds-card-icon { display: flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border-radius: 0.5rem; border: 1px solid oklch(0.19 0.002 90 / 10%); color: oklch(0.19 0.002 90); } .ds-card-title { font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-weight: 700; font-size: 1.5rem; color: oklch(0.19 0.002 90); margin-top: 1.5rem; } .ds-card-body { font-family: Inter, system-ui, sans-serif; color: oklch(0.19 0.002 90 / 60%); margin-top: 0.75rem; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Transparent field with hairline border and a soft focus ring.",
+      "html": "<input class=\"ds-input\" type=\"text\" placeholder=\"Work email\" />",
+      "css": ".ds-input { width: 100%; background: transparent; border: 1px solid oklch(0.19 0.002 90 / 14%); border-radius: 0.5rem; padding: 0.5rem 0.75rem; font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; color: oklch(0.19 0.002 90); } .ds-input::placeholder { color: oklch(0.19 0.002 90 / 40%); } .ds-input:focus-visible { outline: none; border-color: oklch(0.19 0.002 90 / 30%); box-shadow: 0 0 0 3px oklch(0.19 0.002 90 / 30%); }"
+    },
+    {
+      "name": "Nav Link",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Uppercase tracked header navigation link.",
+      "html": "<a class=\"ds-nav-link\" href=\"#applications\">Applications</a>",
+      "css": ".ds-nav-link { font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: oklch(0.19 0.002 90 / 60%); text-decoration: none; transition: color 0.2s; } .ds-nav-link:hover, .ds-nav-link:focus-visible { color: oklch(0.19 0.002 90); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Site Ledger",
+    "overview": "OPS.RDCC.AI reads like a construction site's logbook made digital: warm paper tone, hand-drawn line-art diagrams of real plant and delivery equipment, and monospace figures wherever a number is a measured fact rather than decoration. Nothing here is loud. The system earns trust the way a well-kept ledger does — through precision, restraint, and the confidence to leave most of the page empty. The pairing does three jobs at once: heavy, geometric Plus Jakarta Sans headlines make a confident claim; quiet Inter carries the supporting detail; and JetBrains Mono marks anything measured — stats, step numbers, percentages — as data, not typography. Explicitly rejected: the generic dark-mode \"AI startup\" dashboard look (glassmorphism, purple/blue gradients, glowing accents). This is a paper-and-ink system that happens to run in a browser.",
+    "keyCharacteristics": [
+      "Warm cream paper background, near-black ink text — never pure white/black.",
+      "A single green accent, used only where something is real: live status, active state, measured progress.",
+      "Flat by design — depth comes from hairline borders and background-color steps, never shadows.",
+      "Hand-drawn, single-weight line-art icons and diagrams instead of filled/glyph icon sets.",
+      "Monospace numerals anywhere a figure is a fact (stats, step badges, percentages)."
+    ],
+    "rules": [
+      { "name": "The Earned Accent Rule", "body": "Field Green appears only where it signals something true and current — a live badge, an active step, a measured percentage. It never fills backgrounds, never decorates idle UI, and never appears \"just because.\" If removing the green wouldn't remove information, it shouldn't be there.", "section": "colors" },
+      { "name": "The Ink-Alpha Rule", "body": "There is no second gray. Every muted/secondary text color is Ink at reduced opacity (60%), and every border is Ink at 10%. This keeps light and dark mode in lockstep with one relationship instead of two palettes to maintain.", "section": "colors" },
+      { "name": "The Measured-Number Rule", "body": "Any number that represents a real, current measurement (uptime, user count, a percentage, a step index) is set in JetBrains Mono. Any number that is just prose stays in Inter. The font itself tells the reader which numbers to trust as live data.", "section": "typography" },
+      { "name": "The No-Shadow Rule", "body": "If a surface needs to look \"raised,\" give it a background-color step and a hairline border, not a box-shadow. The one exception is the flow-diagram's active-node halo, which is a stroked ring, not a shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep Field Green reserved for live/active/measured signals only (The Earned Accent Rule).",
+      "Do set every muted text color as Ink at 60% opacity and every border as Ink at 10% opacity — never introduce a second gray (The Ink-Alpha Rule).",
+      "Do use JetBrains Mono for any number that is a real, current measurement (The Measured-Number Rule).",
+      "Do convey depth with a background-color step + hairline border, never a box-shadow (The No-Shadow Rule).",
+      "Do use hand-drawn, single-weight line-art (stroke, no fill) for any new icon or diagram, matching the existing flow/CTA illustrations."
+    ],
+    "donts": [
+      "Don't introduce drop shadows, glassmorphism, or glow effects anywhere — this is explicitly not the dark-mode SaaS dashboard aesthetic.",
+      "Don't use purple/blue gradients or a second accent color; the system has exactly one accent.",
+      "Don't set a measured figure (a stat, a percentage, a step number) in Inter or Plus Jakarta Sans — it belongs in JetBrains Mono.",
+      "Don't invent new ecosystem apps, customer logos, or testimonials to fill out a section — see PRODUCT.md's Evidence on Hand."
+    ]
+  }
+}

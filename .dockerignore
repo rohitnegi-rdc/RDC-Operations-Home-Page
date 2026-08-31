@@ -1,0 +1,10 @@
+node_modules
+.git
+.svelte-kit
+build
+.vscode
+screenshots
+*.log
+.env
+.env.*
+!.env.example
