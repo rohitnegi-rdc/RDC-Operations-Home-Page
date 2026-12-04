@@ -4,4 +4,9 @@ services:
     container_name: rdc-ops-home
     ports:
       - "6009:6009"
+    environment:
+      # Inside the container 127.0.0.1 is the container itself, so reach ACS on the host.
+      ACS_UPSTREAM: ${ACS_UPSTREAM:-http://host.docker.internal:6011}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     restart: unless-stopped
