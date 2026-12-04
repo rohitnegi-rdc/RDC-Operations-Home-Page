@@ -5,8 +5,15 @@ services:
     ports:
       - "6009:6009"
     environment:
-      # Inside the container 127.0.0.1 is the container itself, so reach ACS on the host.
-      ACS_UPSTREAM: ${ACS_UPSTREAM:-http://host.docker.internal:6011}
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
+      # ACS runs in its own container (acs-app-1, port 3000 inside it). This app joins
+      # ACS's Docker network and reaches it by container name.
+      ACS_UPSTREAM: ${ACS_UPSTREAM:-http://acs-app-1:3000}
+    networks:
+      - default
+      - acs
     restart: unless-stopped
+
+networks:
+  acs:
+    external: true
+    name: ${ACS_NETWORK:-acs_default}
